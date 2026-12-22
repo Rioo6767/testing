@@ -1,5 +1,4 @@
-﻿local SRC = [==[
--- FNTD Legacy (Delta). Data: folder FNTD_Legacy
+﻿-- FNTD Legacy (Delta). Data: folder FNTD_Legacy
 local VERSION = "1.19.10"
 local CONFIG = {
     Folder = "FNTD_Legacy",
@@ -2764,9 +2763,3 @@ end)
 conns[#conns + 1] = Players.PlayerRemoving:Connect(function(pl)
  if pl == LP then Log("LocalPlayer keluar dari game", true) end
 end)
-]==]
-local g = (getgenv and getgenv()) or _G
-g.FNTD_SRC = SRC
-local f, err = loadstring(SRC)
-if not f then warn("[FNTD Legacy] gagal memuat skrip: " .. tostring(err)) return end
-f()
